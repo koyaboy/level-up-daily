@@ -177,9 +177,9 @@ Link: [github.com/koyaboy/touch-grass](https://github.com/koyaboy/touch-grass)
 - Sometimes the most productive thing you can do is step away for a minute and stop pretending brute force is helping.
 
 ### [![FirstRep](https://www.google.com/s2/favicons?sz=32&domain_url=https://github.com)](https://github.com/koyaboy/firstrep) FirstRep
-Link: [github.com/koyaboy/firstrep](https://github.com/koyaboy/firstrep)
+Link: [www.firstrep.xyz](https://www.firstrep.xyz/individuals)
 
-- A fitness app I built to stay more consistent with training.
+- A fitness app I built to stay more consistent with training via competition and collaboration.
 - Physical health affects how well you think, how well you focus, and honestly how patient you are with hard problems.
 
 ## 🤝 Contributing
