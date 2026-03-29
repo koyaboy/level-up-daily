@@ -1,6 +1,6 @@
 <div align="center">
 
-# level-up-daily
+# Level Up Daily
 
 ### Developer resources I actually use, revisit, and recommend
 
