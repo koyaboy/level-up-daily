@@ -16,11 +16,11 @@
 
 ## 👋 Why This Exists
 
-I started `level-up-daily` because people kept asking me the same question: "What should I use to actually get better?"
+I started `level-up-daily` because I wanted to share what has actually been working for me and also learn from other engineers doing the same.
 
-This repo is my answer.
+I have been a little obsessed with learning, improving, and building things for a long time, so this repo is one way of putting that energy somewhere useful. It is me giving away what I know, picking up better resources from other people, and hopefully connecting with more builders who take growth seriously.
 
-It started as a personal knowledge-sharing session, then turned into an open-source list I can point people to without overexplaining every time. Nothing here is included because it looked nice on social media. It is here because I used it, learned from it, or found it genuinely useful enough to recommend to another developer with a straight face.
+Nothing here is included because it looked nice on social media. It is here because I used it, learned from it, or found it genuinely useful enough to recommend to another developer with a straight face.
 
 It is also open to community PRs. If you have something that genuinely helped you level up, add it. Just be honest about why it belongs here.
 
